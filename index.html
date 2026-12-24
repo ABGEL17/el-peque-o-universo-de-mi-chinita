@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El pequeño universo de mi chinita</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+   
+  margin: 0;
+  font-family: Georgia, serif;
+  color: #fff4fa;
+  background: linear-gradient(160deg, #11142f, #302044, #563b62);
+  text-align: center;
+}
+
+section {
+  padding: 75px 20px;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  background:
+    radial-gradient(circle at 20% 20%, #ffffff30 1px, transparent 2px),
+    radial-gradient(circle at 80% 35%, #ffffff40 1px, transparent 2px),
+    radial-gradient(circle at 60% 75%, #ffffff30 1px, transparent 2px),
+    linear-gradient(160deg, #11142f, #39264d);
+}
+
+h1 {
+  font-size: clamp(2.5rem, 7vw, 4.5rem);
+  color: #ffe0f0;
+  max-width: 850px;
+  margin-bottom: 15px;
+}
+
+h2 {
+  color: #ffd9ed;
+  font-size: 2rem;
+}
+
+p {
+  line-height: 1.8;
+  max-width: 650px;
+  margin: 15px auto;
+  font-size: 1.08rem;
+}
+
+.subtitle {
+  color: #e8cce8;
+}
+
+button {
+  border: 1px solid #f8cce5;
+  border-radius: 30px;
+  padding: 13px 25px;
+  background: #f6d5e9;
+  color: #382342;
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 12px;
+  transition: .3s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  background: #fff0f8;
+}
+
+.symbols, .reasons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  max-width: 950px;
+  margin: 35px auto;
+}
+
+.card {
+  background: #ffffff12;
+  border: 1px solid #ffffff25;
+  border-radius: 20px;
+  padding: 25px;
+  width: min(260px, 100%);
+  backdrop-filter: blur(8px);
+}
+
+.emoji {
+  font-size: 2.7rem;
+}
+
+.reason {
+  width: min(280px, 100%);
+}
+
+#message, #letter {
+  display: none;
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 20px;
+  background: #ffffff18;
+  line-height: 1.9;
+  animation: appear .7s ease;
+}
+
+@keyframes appear {
+  from {opacity: 0; transform: translateY(12px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+footer {
+  padding: 50px 20px;
+  background: #11142f;
+  color: #f8d9eb;
+}
+
+.small {
+  font-size: .9rem;
+  color: #d9c5df;
+}
+.floating {
+  position: fixed;
+  z-index: 10;
+  pointer-events: none;
+  font-size: 25px;
+  animation: floatAround 9s ease-in-out infinite;
+  opacity: 0.8;
+}
+
+.floating.one {
+  top: 18%;
+  left: 7%;
+}
+
+.floating.two {
+  top: 55%;
+  right: 8%;
+  animation-delay: 2s;
+}
+
+.floating.three {
+  bottom: 12%;
+  left: 15%;
+  animation-delay: 4s;
+}
+
+@keyframes floatAround {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-25px) rotate(15deg);
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="floating one">⭐</div>
+<div class="floating two">🦋</div>
+<div class="floating three">✨</div>
+<section class="hero">
+  <div class="emoji">⭐ 🦋 ⭐</div>
+  <p class="subtitle">Un pequeño lugar hecho especialmente para ti</p>
+  <h1>El pequeño universo de mi chinita</h1>
+  <p>
+    Un universo lleno de estrellas, gatitos y mariposas,
+    pero sobre todo lleno de pequeñas cosas que amo de ti.
+  </p>
+  <p>Para Loren, con muchísimo amor. ❤️</p>
+  <button onclick="document.getElementById('universo').scrollIntoView({behavior:'smooth'})">
+    Entrar a nuestro universo ✨
+  </button>
+</section>
+
+<section id="universo">
+  <h2>Nuestro pequeño universo</h2>
+  <p>Hay tres pequeñas cosas que representan lo bonito que eres para mí.</p>
+
+  <div class="symbols">
+    <div class="card">
+      <div class="emoji">⭐</div>
+      <h3>Estrellas</h3>
+      <p>Porque haces que hasta mis días más sencillos tengan algo especial.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🐈</div>
+      <h3>Gatitos</h3>
+      <p>Por tu ternura y todas esas pequeñas ocurrencias que me encantan.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🦋</div>
+      <h3>Mariposas</h3>
+      <p>Porque conocerte ha sido una de las cosas más bonitas que me han pasado.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Cinco cosas que amo de ti</h2>
+  <p>Quizá parecen pequeñas, pero para mí significan muchísimo.</p>
+
+  <div class="reasons">
+    <div class="card reason">
+      <div class="emoji">🫂</div>
+      <h3>Tu forma de abrazarme</h3>
+      <p>Porque cuando estoy entre tus brazos siento que estoy justo donde quiero estar.</p>
+    </div>
+
+    <div class="card reason">
+      <div class="emoji">🦋</div>
+      <h3>Tus historias que nunca terminan</h3>
+      <p>Porque podría escucharte hablar durante horas y nunca me cansaría de conocer cada cosita que pasa por tu cabecita.</p>
+    </div>
+
+    <div class="card reason">
+      <div class="emoji">✨</div>
+      <h3>Tus ojitos que me dejan embobado</h3>
+      <p>Porque no importa cuántas veces los vea, siempre encuentro una razón para quedarme mirándolos como menso.</p>
+    </div>
+
+    <div class="card reason">
+      <div class="emoji">🐈</div>
+      <h3>Tus ocurrencias que me hacen reír</h3>
+      <p>Porque tienes una manera tan tuya de alegrarme los días, incluso cuando no estoy teniendo uno bueno.</p>
+    </div>
+
+    <div class="card reason">
+      <div class="emoji">❤️</div>
+      <h3>La tranquilidad que siento cuando estoy contigo</h3>
+      <p>Porque a tu lado puedo ser yo mismo, sentirme querido y disfrutar hasta de los momentos más sencillos.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Una pequeña sorpresa para ti</h2>
+  <p>Hay algo que quiero que leas. Es solamente para ti.</p>
+
+  <button onclick="document.getElementById('letter').style.display='block'; this.style.display='none'">
+    💌 Abrir una cartita para ti
+  </button>
+
+  <div id="letter">
+    <h2>Para mi chinita hermosa</h2>
+    <p>
+      Si pudiera crear un pequeño universo, estaría lleno de
+      estrellas que me recuerden lo especial que eres,
+      gatitos que representen tu ternura y mariposas que
+      cuenten lo bonito que ha sido encontrarte.
+    </p>
+    <p>
+      Y en medio de todo ese universo estarías tú,
+      porque eres la persona que le da sentido a cada uno
+      de esos pequeños detalles.
+    </p>
+    <p>
+      A veces quisiera tenerte cerquita, abrazarte,
+      escucharte contar tus historias y quedarme mirando
+      tus ojitos.
+    </p>
+    <p>
+      Te amo, mi chinita. ❤️
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="emoji">🌙 ⭐ 🦋</div>
+  <h2>Para mi Abrílota</h2>
+  <p>
+    Este es mi pequeño universo para ti,
+    un lugar donde guardo todas esas cositas
+    que amo de ti y que a veces no sé cómo explicar.
+  </p>
+  <h3>Con muchísimo amor, tu Ángel. ❤️</h3>
+  <p class="small">Hecho especialmente para Loren.</p>
+</footer>
+
+</body>
+</html>
